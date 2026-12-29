@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="377.4560255189902" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="377.4560255189902" y="0" width="77.4807833586631" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="454.93680887765333" y="0" width="1.558733554160679" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="456.495542431814" y="0" width="1.1719857004830103" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="457.66752813229704" y="0" width="1.0411089936125766" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="458.7086371259096" y="0" width="0.5220997115972298" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="459.2307368375068" y="0" width="0.387027783893419" height="8" fill="#2379F4"/>
-                    <rect mask="url(#languages-bar)" x="459.6177646214002" y="0" width="0.3822353785997748" height="8" fill="#5686a5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="380.57071911060603" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="380.57071911060603" y="0" width="74.68710764169005" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.25782675229607" y="0" width="1.4071172212088394" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="456.66494397350493" y="0" width="1.1358840574691142" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="457.80082803097406" y="0" width="0.9398414438165406" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="458.7406694747906" y="0" width="0.47131563532178883" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="459.2119851101124" y="0" width="0.43863288143016976" height="8" fill="#5686a5"/>
+                    <rect mask="url(#languages-bar)" x="459.65061799154256" y="0" width="0.34938200845747924" height="8" fill="#2379F4"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -40,8 +40,8 @@
                                 C#
                             </div>
                             <small>
-                                <div>101 MB</div>
-                                <div>82.06%</div>
+                                <div>112 MB</div>
+                                <div>82.73%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -53,7 +53,7 @@
                             </div>
                             <small>
                                 <div>417 kB</div>
-                                <div>0.34%</div>
+                                <div>0.31%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -65,19 +65,19 @@
                             </div>
                             <small>
                                 <div>278 kB</div>
-                                <div>0.23%</div>
+                                <div>0.2%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#2379F4" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#5686a5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Slint
+                                GLSL
                             </div>
                             <small>
-                                <div>103 kB</div>
-                                <div>0.08%</div>
+                                <div>130 kB</div>
+                                <div>0.1%</div>
                             </small>
                         </div>
                     </section>
@@ -90,8 +90,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>20.7 MB</div>
-                                <div>16.84%</div>
+                                <div>22.1 MB</div>
+                                <div>16.24%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -102,7 +102,7 @@
                                 PowerShell
                             </div>
                             <small>
-                                <div>314 kB</div>
+                                <div>337 kB</div>
                                 <div>0.25%</div>
                             </small>
                         </div>
@@ -115,18 +115,18 @@
                             </div>
                             <small>
                                 <div>139 kB</div>
-                                <div>0.11%</div>
+                                <div>0.1%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#5686a5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#2379F4" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                GLSL
+                                Slint
                             </div>
                             <small>
-                                <div>102 kB</div>
+                                <div>103 kB</div>
                                 <div>0.08%</div>
                             </small>
                         </div>
